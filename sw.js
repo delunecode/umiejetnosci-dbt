@@ -1,6 +1,6 @@
 // Umiejętności DBT – działanie bez internetu.
 // Przy każdej nowej wersji aplikacji zmień numer VERSION, żeby telefony pobrały nowe pliki.
-const VERSION = "1.0.0";
+const VERSION = "1.0.1";
 const CACHE = "dbt-" + VERSION;
 const FILES = [
   "./",
