@@ -1,6 +1,6 @@
 // Umiejętności DBT – działanie bez internetu.
 // Przy każdej nowej wersji aplikacji zmień numer VERSION, żeby telefony pobrały nowe pliki.
-const VERSION = "1.0.1";
+const VERSION = "1.0.2";
 const CACHE = "dbt-" + VERSION;
 const FILES = [
   "./",
@@ -11,7 +11,8 @@ const FILES = [
   "icons/icon-192.png",
   "icons/icon-512.png",
   "icons/maskable-512.png",
-  "icons/apple-touch-icon.png"
+  "icons/apple-touch-icon.png",
+  "icons/favicon-32.png"
 ];
 
 self.addEventListener("install", (e) => {
